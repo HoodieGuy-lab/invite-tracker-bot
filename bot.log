@@ -1,0 +1,215 @@
+2025-09-06 12:49:34,957 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-06 12:49:34,967 - INFO - Successfully loaded leaderboard
+2025-09-06 12:49:34,970 - ERROR - DISCORD_BOT_TOKEN environment variable not set
+2025-09-06 12:49:49,773 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-06 12:49:49,774 - INFO - Successfully loaded leaderboard
+2025-09-06 12:49:49,775 - ERROR - DISCORD_BOT_TOKEN environment variable not set
+2025-09-06 12:50:05,692 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-06 12:50:05,694 - INFO - Successfully loaded leaderboard
+2025-09-06 12:50:05,696 - INFO - logging in using static token
+2025-09-06 12:50:07,456 - INFO - Shard ID None has connected to Gateway (Session ID: 5413a64134f31ac31e288df0dd34e98c).
+2025-09-06 12:50:09,474 - INFO - Logged in as Invite Tracker#1195 (ID: 1413851216802484324)
+2025-09-06 12:50:09,475 - INFO - Connected to 1 guilds
+2025-09-06 12:50:09,790 - INFO - Leaderboard saved successfully
+2025-09-06 12:51:10,055 - INFO - Leaderboard saved successfully
+2025-09-06 12:52:09,981 - INFO - Leaderboard saved successfully
+2025-09-06 12:53:09,924 - INFO - Leaderboard saved successfully
+2025-09-06 12:55:18,945 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-06 12:55:18,947 - INFO - Successfully loaded leaderboard
+2025-09-06 12:57:17,774 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-06 12:57:17,775 - INFO - Successfully loaded leaderboard
+2025-09-06 12:57:17,775 - ERROR - DISCORD_BOT_TOKEN environment variable not set
+2025-09-06 12:57:56,051 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-06 12:57:56,052 - INFO - Successfully loaded leaderboard
+2025-09-06 12:57:56,053 - WARNING - PyNaCl is not installed. Voice features are disabled (not used in this bot).
+2025-09-06 12:57:56,055 - INFO - logging in using static token
+2025-09-06 12:57:57,832 - INFO - Shard ID None has connected to Gateway (Session ID: 093941d25cc8e7d0ffd99ad03e1c0b1a).
+2025-09-06 12:57:59,839 - INFO - Logged in as Invite Tracker#1195 (ID: 1413851216802484324)
+2025-09-06 12:57:59,839 - INFO - Connected to 1 guilds
+2025-09-06 12:58:00,128 - INFO - Leaderboard saved successfully
+2025-09-06 12:59:00,462 - INFO - Leaderboard saved successfully
+2025-09-06 12:59:54,531 - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-09-06 12:59:54,534 - INFO - Successfully loaded leaderboard
+2025-09-06 12:59:54,535 - WARNING - PyNaCl is not installed. Voice features are disabled (not used in this bot).
+2025-09-06 12:59:54,538 - INFO - logging in using static token
+2025-09-06 12:59:56,057 - INFO - Shard ID None has connected to Gateway (Session ID: 3f9e0c28574cbbe5e6a6761193f2dec9).
+2025-09-06 12:59:58,071 - INFO - Logged in as Invite Tracker#1195 (ID: 1413851216802484324)
+2025-09-06 12:59:58,071 - INFO - Connected to 1 guilds
+2025-09-06 12:59:58,322 - INFO - Synced 0 global slash commands
+2025-09-06 12:59:58,595 - INFO - Leaderboard saved successfully
+2025-09-06 13:00:58,787 - INFO - Leaderboard saved successfully
+2025-09-06 13:01:58,788 - INFO - Leaderboard saved successfully
+2025-09-06 13:02:58,834 - INFO - Leaderboard saved successfully
+2025-09-06 13:04:17,735 - INFO - Successfully loaded leaderboard
+2025-09-06 13:04:17,736 - ERROR - DISCORD_BOT_TOKEN environment variable not set
+2025-09-06 13:05:46,336 - INFO - Successfully loaded leaderboard
+2025-09-06 13:05:46,339 - INFO - logging in using static token
+2025-09-06 13:05:48,147 - INFO - Shard ID None has connected to Gateway (Session ID: 1c155382a761da8cf36426b7f4ec8450).
+2025-09-06 13:05:50,160 - INFO - Logged in as Invite Tracker#1195 (ID: 1413851216802484324)
+2025-09-06 13:05:50,161 - INFO - Connected to 1 guilds
+2025-09-06 13:05:50,399 - INFO - Synced 0 global slash commands
+2025-09-06 13:05:50,743 - INFO - Leaderboard saved successfully
+2025-09-06 13:06:50,840 - INFO - Leaderboard saved successfully
+2025-09-06 13:07:32,700 - ERROR - Command error: Command raised an exception: TypeError: 'Command' object is not callable
+2025-09-06 13:10:01,358 - INFO - Successfully loaded leaderboard
+2025-09-06 13:10:01,362 - INFO - logging in using static token
+2025-09-06 13:10:03,135 - INFO - Shard ID None has connected to Gateway (Session ID: cff22d53ededa54ca5eab1fdbc212b33).
+2025-09-06 13:10:05,154 - INFO - Logged in as Invite Tracker#1195 (ID: 1413851216802484324)
+2025-09-06 13:10:05,154 - INFO - Connected to 1 guilds
+2025-09-06 13:10:05,566 - INFO - Synced 0 global slash commands: 
+2025-09-06 13:10:06,067 - INFO - Leaderboard saved successfully
+2025-09-06 13:11:06,071 - INFO - Leaderboard saved successfully
+2025-09-06 13:12:06,073 - INFO - Leaderboard saved successfully
+2025-09-06 13:13:06,414 - INFO - Leaderboard saved successfully
+2025-09-06 13:13:14,005 - INFO - Successfully loaded leaderboard
+2025-09-06 13:13:14,007 - ERROR - DISCORD_BOT_TOKEN environment variable not set
+2025-09-06 13:13:29,051 - INFO - Successfully loaded leaderboard
+2025-09-06 13:13:29,054 - INFO - logging in using static token
+2025-09-06 13:13:30,654 - INFO - Shard ID None has connected to Gateway (Session ID: f1d37029090bd3fbef02e976bc183698).
+2025-09-06 13:13:32,674 - INFO - Logged in as Invite Tracker#1195 (ID: 1413851216802484324)
+2025-09-06 13:13:32,674 - INFO - Connected to 1 guilds
+2025-09-06 13:13:33,110 - INFO - Synced 4 global slash commands: inviteleaderboard, help, resetleaderboard, sync
+2025-09-06 13:13:33,393 - INFO - Leaderboard saved successfully
+2025-09-06 13:14:33,446 - INFO - Leaderboard saved successfully
+2025-09-06 13:15:33,827 - INFO - Leaderboard saved successfully
+2025-09-06 13:16:33,561 - INFO - Leaderboard saved successfully
+2025-09-06 13:17:34,554 - INFO - Leaderboard saved successfully
+2025-09-06 13:18:33,603 - INFO - Leaderboard saved successfully
+2025-09-06 13:19:33,723 - INFO - Leaderboard saved successfully
+2025-09-06 13:20:33,648 - INFO - Leaderboard saved successfully
+2025-09-06 13:21:33,575 - INFO - Leaderboard saved successfully
+2025-09-06 13:22:33,654 - INFO - Leaderboard saved successfully
+2025-09-06 13:23:33,613 - INFO - Leaderboard saved successfully
+2025-09-06 13:24:33,595 - INFO - Leaderboard saved successfully
+2025-09-06 13:25:33,689 - INFO - Leaderboard saved successfully
+2025-09-06 13:26:33,937 - INFO - Leaderboard saved successfully
+2025-09-06 13:27:33,567 - INFO - Leaderboard saved successfully
+2025-09-06 13:28:33,642 - INFO - Leaderboard saved successfully
+2025-09-06 13:29:33,566 - INFO - Leaderboard saved successfully
+2025-09-06 13:30:33,681 - INFO - Leaderboard saved successfully
+2025-09-06 13:31:33,596 - INFO - Leaderboard saved successfully
+2025-09-06 13:32:33,630 - INFO - Leaderboard saved successfully
+2025-09-06 13:33:33,588 - INFO - Leaderboard saved successfully
+2025-09-06 13:34:34,359 - INFO - Leaderboard saved successfully
+2025-09-06 13:35:33,671 - INFO - Leaderboard saved successfully
+2025-09-06 13:36:33,642 - INFO - Leaderboard saved successfully
+2025-09-06 13:37:33,630 - INFO - Leaderboard saved successfully
+2025-09-06 13:38:33,697 - INFO - Leaderboard saved successfully
+2025-09-06 13:39:33,599 - INFO - Leaderboard saved successfully
+2025-09-06 13:40:33,614 - INFO - Leaderboard saved successfully
+2025-09-06 13:41:33,639 - INFO - Leaderboard saved successfully
+2025-09-06 13:42:33,619 - INFO - Leaderboard saved successfully
+2025-09-06 13:43:33,661 - INFO - Leaderboard saved successfully
+2025-09-06 13:44:33,593 - INFO - Leaderboard saved successfully
+2025-09-06 13:45:33,581 - INFO - Leaderboard saved successfully
+2025-09-06 13:46:33,628 - INFO - Leaderboard saved successfully
+2025-09-06 13:47:33,568 - INFO - Leaderboard saved successfully
+2025-09-06 13:48:33,716 - INFO - Leaderboard saved successfully
+2025-09-06 13:49:33,561 - INFO - Leaderboard saved successfully
+2025-09-06 13:50:33,640 - INFO - Leaderboard saved successfully
+2025-09-06 13:51:33,598 - INFO - Leaderboard saved successfully
+2025-09-06 13:52:33,582 - INFO - Leaderboard saved successfully
+2025-09-06 13:53:33,686 - INFO - Leaderboard saved successfully
+2025-09-06 13:54:33,701 - INFO - Leaderboard saved successfully
+2025-09-06 13:55:33,572 - INFO - Leaderboard saved successfully
+2025-09-06 13:56:33,564 - INFO - Leaderboard saved successfully
+2025-09-06 13:57:33,566 - INFO - Leaderboard saved successfully
+2025-09-06 13:58:33,616 - INFO - Leaderboard saved successfully
+2025-09-06 13:59:33,699 - INFO - Leaderboard saved successfully
+2025-09-06 14:00:33,658 - INFO - Leaderboard saved successfully
+2025-09-06 14:01:33,658 - INFO - Leaderboard saved successfully
+2025-09-06 14:02:33,719 - INFO - Leaderboard saved successfully
+2025-09-06 14:03:33,586 - INFO - Leaderboard saved successfully
+2025-09-06 14:04:33,708 - INFO - Leaderboard saved successfully
+2025-09-06 14:05:33,715 - INFO - Leaderboard saved successfully
+2025-09-06 14:06:33,699 - INFO - Leaderboard saved successfully
+2025-09-06 14:07:33,585 - INFO - Leaderboard saved successfully
+2025-09-06 14:08:33,582 - INFO - Leaderboard saved successfully
+2025-09-06 14:09:33,580 - INFO - Leaderboard saved successfully
+2025-09-06 14:10:33,658 - INFO - Leaderboard saved successfully
+2025-09-06 14:11:33,574 - INFO - Leaderboard saved successfully
+2025-09-06 14:21:42,749 - INFO - Successfully loaded leaderboard
+2025-09-06 14:21:42,771 - INFO - logging in using static token
+2025-09-06 14:21:44,820 - INFO - Shard ID None has connected to Gateway (Session ID: 3bd807ea92ccc3547dcc91890eece867).
+2025-09-06 14:21:46,858 - INFO - Logged in as Invite Tracker#1195 (ID: 1413851216802484324)
+2025-09-06 14:21:46,859 - INFO - Connected to 1 guilds
+2025-09-06 14:21:47,277 - INFO - Synced 4 global slash commands: inviteleaderboard, help, resetleaderboard, sync
+2025-09-06 14:21:47,582 - INFO - Leaderboard saved successfully
+2025-09-06 14:22:47,636 - INFO - Leaderboard saved successfully
+2025-09-06 14:23:47,828 - INFO - Leaderboard saved successfully
+2025-09-06 14:24:47,898 - INFO - Leaderboard saved successfully
+2025-09-06 14:25:47,733 - INFO - Leaderboard saved successfully
+2025-09-06 14:26:47,762 - INFO - Leaderboard saved successfully
+2025-09-06 14:27:47,739 - INFO - Leaderboard saved successfully
+2025-09-06 14:28:47,795 - INFO - Leaderboard saved successfully
+2025-09-06 14:29:47,988 - INFO - Leaderboard saved successfully
+2025-09-06 14:30:47,813 - INFO - Leaderboard saved successfully
+2025-09-06 14:31:47,795 - INFO - Leaderboard saved successfully
+2025-09-06 14:32:47,737 - INFO - Leaderboard saved successfully
+2025-09-06 14:33:47,731 - INFO - Leaderboard saved successfully
+2025-09-06 14:34:47,738 - INFO - Leaderboard saved successfully
+2025-09-06 14:35:47,827 - INFO - Leaderboard saved successfully
+2025-09-06 14:36:48,590 - INFO - Leaderboard saved successfully
+2025-09-06 14:37:47,734 - INFO - Leaderboard saved successfully
+2025-09-06 14:38:47,754 - INFO - Leaderboard saved successfully
+2025-09-06 14:39:47,804 - INFO - Leaderboard saved successfully
+2025-09-06 14:40:47,834 - INFO - Leaderboard saved successfully
+2025-09-06 14:41:47,804 - INFO - Leaderboard saved successfully
+2025-09-06 14:42:48,054 - INFO - Leaderboard saved successfully
+2025-09-06 14:43:47,774 - INFO - Leaderboard saved successfully
+2025-09-06 14:44:48,582 - INFO - Leaderboard saved successfully
+2025-09-06 14:45:47,821 - INFO - Leaderboard saved successfully
+2025-09-06 14:46:47,833 - INFO - Leaderboard saved successfully
+2025-09-06 14:47:47,833 - INFO - Leaderboard saved successfully
+2025-09-06 14:48:47,780 - INFO - Leaderboard saved successfully
+2025-09-06 14:49:47,787 - INFO - Leaderboard saved successfully
+2025-09-06 14:50:48,034 - INFO - Leaderboard saved successfully
+2025-09-06 14:51:48,333 - INFO - Leaderboard saved successfully
+2025-09-06 14:52:47,749 - INFO - Leaderboard saved successfully
+2025-09-06 14:53:48,507 - INFO - Leaderboard saved successfully
+2025-09-06 14:54:48,197 - INFO - Leaderboard saved successfully
+2025-09-06 14:55:47,785 - INFO - Leaderboard saved successfully
+2025-09-06 14:56:47,857 - INFO - Leaderboard saved successfully
+2025-09-06 14:57:47,875 - INFO - Leaderboard saved successfully
+2025-09-06 14:58:47,838 - INFO - Leaderboard saved successfully
+2025-09-06 14:59:47,793 - INFO - Leaderboard saved successfully
+2025-09-06 15:00:48,765 - INFO - Leaderboard saved successfully
+2025-09-06 15:01:48,059 - INFO - Leaderboard saved successfully
+2025-09-06 15:02:47,953 - INFO - Leaderboard saved successfully
+2025-09-06 15:03:47,820 - INFO - Leaderboard saved successfully
+2025-09-06 15:04:47,783 - INFO - Leaderboard saved successfully
+2025-09-06 15:05:47,805 - INFO - Leaderboard saved successfully
+2025-09-06 15:06:47,782 - INFO - Leaderboard saved successfully
+2025-09-06 15:07:47,920 - INFO - Leaderboard saved successfully
+2025-09-06 15:08:47,793 - INFO - Leaderboard saved successfully
+2025-09-06 15:09:47,743 - INFO - Leaderboard saved successfully
+2025-09-06 15:10:47,771 - INFO - Leaderboard saved successfully
+2025-09-06 15:11:48,086 - INFO - Leaderboard saved successfully
+2025-09-06 15:12:48,596 - INFO - Leaderboard saved successfully
+2025-09-06 15:13:48,477 - INFO - Leaderboard saved successfully
+2025-09-06 15:14:47,737 - INFO - Leaderboard saved successfully
+2025-09-06 15:15:47,865 - INFO - Leaderboard saved successfully
+2025-09-06 15:16:47,802 - INFO - Leaderboard saved successfully
+2025-09-06 15:17:47,861 - INFO - Leaderboard saved successfully
+2025-09-06 15:18:47,786 - INFO - Leaderboard saved successfully
+2025-09-06 15:19:47,752 - INFO - Leaderboard saved successfully
+2025-09-06 15:20:47,860 - INFO - Leaderboard saved successfully
+2025-09-06 15:21:47,819 - INFO - Leaderboard saved successfully
+2025-09-06 15:22:47,782 - INFO - Leaderboard saved successfully
+2025-09-06 15:23:47,836 - INFO - Leaderboard saved successfully
+2025-09-06 15:24:48,506 - INFO - Leaderboard saved successfully
+2025-09-06 15:25:47,885 - INFO - Leaderboard saved successfully
+2025-09-06 15:26:47,770 - INFO - Leaderboard saved successfully
+2025-09-06 15:27:47,827 - INFO - Leaderboard saved successfully
+2025-09-06 15:28:47,765 - INFO - Leaderboard saved successfully
+2025-09-06 15:29:06,276 - INFO - Shard ID None session has been invalidated.
+2025-09-06 15:30:19,855 - INFO - Successfully loaded leaderboard
+2025-09-06 15:30:19,859 - INFO - logging in using static token
+2025-09-06 15:30:21,957 - INFO - Shard ID None has connected to Gateway (Session ID: 926bf447d39c9a4b6190e50141960464).
+2025-09-06 15:30:23,963 - INFO - Logged in as Invite Tracker#1195 (ID: 1413851216802484324)
+2025-09-06 15:30:23,963 - INFO - Connected to 1 guilds
+2025-09-06 15:30:24,367 - INFO - Synced 4 global slash commands: inviteleaderboard, help, resetleaderboard, sync
+2025-09-06 15:30:24,693 - INFO - Leaderboard saved successfully
+2025-09-06 15:31:24,884 - INFO - Leaderboard saved successfully
+2025-09-06 15:32:24,966 - INFO - Leaderboard saved successfully
+2025-09-06 15:33:24,841 - INFO - Leaderboard saved successfully
